@@ -1,5 +1,7 @@
 # latest-news-bot
 
+<img src="assets/line-digest-preview.png" width="720" alt="Two views of a morning LINE digest with Korean headlines, summaries and original article links for World, Japan and Korea">
+
 ## Manage the bot
 
 - [Google AI Studio · Gemini API usage](https://aistudio.google.com/usage)
