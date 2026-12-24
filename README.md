@@ -1,5 +1,9 @@
 # latest-news-bot
 
+- [Google AI Studio · Gemini API usage](https://aistudio.google.com/usage)
+- [LINE Official Account Manager · Account list](https://manager.line.biz/)
+- [Supabase · Project list](https://supabase.com/dashboard/projects)
+
 A personal Korean news digest delivered to LINE every morning. The function collects publisher RSS and Atom feeds hourly. Gemini reviews the previous 24 hours of coverage and groups stories about the same event. The digest selects three distinct stories each for 🌍 World, 🇯🇵 Japan, and 🇰🇷 Korea. Each bold Korean headline appears above its summary and original link. A region with insufficient valid coverage may have fewer stories.
 
 | Job | Japan and Korea (UTC+09:00) | Cron in UTC |
