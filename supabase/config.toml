@@ -1,0 +1,4 @@
+project_id = "latest-news-on-line"
+
+[functions.news-digest]
+verify_jwt = false
