@@ -1,4 +1,4 @@
-project_id = "latest-news-on-line"
+project_id = "latest-news-bot"
 
 [functions.news-digest]
 verify_jwt = false

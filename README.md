@@ -1,4 +1,4 @@
-# Daily LINE news digest
+# latest-news-bot
 
 A personal Korean news digest delivered to LINE every morning. The function collects publisher RSS and Atom feeds hourly. Gemini reviews the previous 24 hours of coverage and groups stories about the same event. The digest selects three distinct stories each for 🌍 World, 🇯🇵 Japan, and 🇰🇷 Korea. Each bold Korean headline appears above its summary and original link. A region with insufficient valid coverage may have fewer stories.
 

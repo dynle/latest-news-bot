@@ -1,4 +1,4 @@
-# Daily LINE news digest
+# latest-news-bot
 
 This project collects publisher feeds and sends one Korean news digest per day to a personal LINE recipient. It uses TypeScript on one Supabase Edge Function, Postgres, and Supabase Cron.
 
