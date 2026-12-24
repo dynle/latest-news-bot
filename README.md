@@ -1,5 +1,7 @@
 # latest-news-bot
 
+## Manage the bot
+
 - [Google AI Studio · Gemini API usage](https://aistudio.google.com/usage)
 - [LINE Official Account Manager · Account list](https://manager.line.biz/)
 - [Supabase · Project list](https://supabase.com/dashboard/projects)
